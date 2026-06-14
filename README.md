@@ -1,4 +1,4 @@
-# NebulaVault 🚀  
+# CryptexVault 🚀  
 ### Decentralized Cloud Storage Platform Powered by Web3
 
 NebulaVault is a next-generation decentralized cloud storage platform built using blockchain technology, IPFS/Filecoin, and end-to-end encryption.
